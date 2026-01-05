@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a full-stack developer showcasing projects, skills, and experience">
+    <meta name="keywords" content="developer, portfolio, web development, programming, projects">
+    <meta name="author" content="Your Name">
+    <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link for keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <h1 class="logo">Your Name</h1>
+                <ul class="nav-menu">
+                    <li><a href="#about-me">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section id="about-me" class="hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <h2 id="hero-heading">Hello, I'm a Passionate Developer</h2>
+                <p>I am a dedicated full-stack developer with expertise in creating innovative web applications and solving complex problems. With a strong foundation in modern technologies and a passion for clean, efficient code, I bring ideas to life through technology. My journey in software development has equipped me with the skills to build scalable, user-friendly applications that make a real impact.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/400x400/4a90e2/ffffff?text=Profile+Photo" alt="Professional portrait of a full-stack developer with a friendly smile, wearing business casual attire" loading="lazy">
+            </div>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading">My Projects</h2>
+                <div class="projects-grid" role="region" aria-label="Portfolio projects showcase">
+                    <article class="project-card">
+                        <figure>
+                            <img src="https://via.placeholder.com/400x250/2ecc71/ffffff?text=E-commerce+Platform" alt="Screenshot of a modern e-commerce website showing product catalog, shopping cart, and checkout interface with green and white color scheme" loading="lazy">
+                            <figcaption>E-commerce Platform</figcaption>
+                        </figure>
+                        <div class="project-content">
+                            <h3>E-commerce Platform</h3>
+                            <p>A full-featured online shopping platform built with React, Node.js, and MongoDB. Features include user authentication, payment processing, inventory management, and responsive design.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Stripe</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-small" aria-label="View live demo of E-commerce Platform">Live Demo</a>
+                                <a href="#" class="btn btn-small btn-outline" aria-label="View source code for E-commerce Platform on GitHub">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <figure>
+                            <img src="https://via.placeholder.com/400x250/3498db/ffffff?text=Task+Management+App" alt="Screenshot of a task management application dashboard showing task lists, progress bars, and team collaboration features with blue and white interface" loading="lazy">
+                            <figcaption>Task Management App</figcaption>
+                        </figure>
+                        <div class="project-content">
+                            <h3>Task Management App</h3>
+                            <p>A collaborative task management application with real-time updates, team collaboration features, and progress tracking. Built using Vue.js and Firebase for seamless user experience.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Vuex</span>
+                                <span class="tech-tag">SCSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-small" aria-label="View live demo of Task Management App">Live Demo</a>
+                                <a href="#" class="btn btn-small btn-outline" aria-label="View source code for Task Management App on GitHub">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <figure>
+                            <img src="https://via.placeholder.com/400x250/e74c3c/ffffff?text=Weather+Dashboard" alt="Screenshot of a weather dashboard displaying current weather conditions, 7-day forecast, and interactive charts with red and white color scheme" loading="lazy">
+                            <figcaption>Weather Dashboard</figcaption>
+                        </figure>
+                        <div class="project-content">
+                            <h3>Weather Dashboard</h3>
+                            <p>An interactive weather dashboard that provides current conditions, forecasts, and historical data visualization. Integrates with multiple weather APIs for accurate information.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Chart.js</span>
+                                <span class="tech-tag">OpenWeather API</span>
+                                <span class="tech-tag">CSS Grid</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-small" aria-label="View live demo of Weather Dashboard">Live Demo</a>
+                                <a href="#" class="btn btn-small btn-outline" aria-label="View source code for Weather Dashboard on GitHub">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <h2 id="skills-heading">My Skills</h2>
+                <div class="skills-content">
+                    <div class="skills-category">
+                        <h3>Frontend Development</h3>
+                        <ul role="list" aria-label="Frontend development skills">
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>React & Redux</li>
+                            <li>Vue.js & Vuex</li>
+                            <li>TypeScript</li>
+                            <li>SASS/SCSS</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Backend Development</h3>
+                        <ul role="list" aria-label="Backend development skills">
+                            <li>Node.js & Express</li>
+                            <li>Python & Django</li>
+                            <li>PHP & Laravel</li>
+                            <li>RESTful APIs</li>
+                            <li>GraphQL</li>
+                            <li>Database Design</li>
+                            <li>Server Management</li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Tools & Technologies</h3>
+                        <ul role="list" aria-label="Development tools and technologies">
+                            <li>Git & GitHub</li>
+                            <li>Docker & Kubernetes</li>
+                            <li>AWS & Azure</li>
+                            <li>MongoDB & PostgreSQL</li>
+                            <li>Webpack & Babel</li>
+                            <li>Jest & Cypress</li>
+                            <li>Agile/Scrum</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Work Together</h3>
+                        <p>I'm always interested in new opportunities and exciting projects. Whether you have a question, want to collaborate, or just want to say hello, feel free to reach out!</p>
+                        <div class="contact-details">
+                            <p><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                            <p><strong>Location:</strong> Your City, Country</p>
+                            <p><strong>LinkedIn:</strong> <a href="#" target="_blank" rel="noopener" aria-label="Visit LinkedIn profile (opens in new tab)">linkedin.com/in/yourprofile</a></p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" action="#" method="post" role="form" aria-labelledby="contact-heading">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required aria-describedby="name-help" aria-required="true">
+                            <small id="name-help" class="form-help">Enter your full name</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required aria-describedby="email-help" aria-required="true">
+                            <small id="email-help" class="form-help">We'll never share your email</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required aria-describedby="subject-help" aria-required="true">
+                            <small id="subject-help" class="form-help">Brief description of your message</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required aria-describedby="message-help" aria-required="true"></textarea>
+                            <small id="message-help" class="form-help">Tell us about your project or inquiry</small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" aria-describedby="submit-help">Send Message</button>
+                        <div id="submit-help" class="sr-only">Click to send your message. All fields are required.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 Your Name. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Visit GitHub profile (opens in new tab)" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" aria-label="Visit LinkedIn profile (opens in new tab)" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="#" aria-label="Visit Twitter profile (opens in new tab)" target="_blank" rel="noopener">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
